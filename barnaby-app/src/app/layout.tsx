@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Cinzel } from "next/font/google";
 import "./globals.css";
-import { cn } from "@/lib/utils";
+import { cn } from "@/src/lib/utils";
 import { AppShell } from "../components/layout/AppShell";
 import { QueryProvider } from "../providers/query-provider";
 

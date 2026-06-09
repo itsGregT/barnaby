@@ -1,6 +1,5 @@
 import type { Campaign } from "@/src/types/campaign";
-import { campaigns } from "@/src/mock/campaigns";
-import { supabase } from "@/lib/supabase";
+import { supabase } from "@/src/lib/supabase";
 
 export async function getCampaigns(): Promise<Campaign[]> {
 	const {data, error} = await supabase
